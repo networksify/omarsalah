@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Omar Salah — Portfolio
 
 One-page portfolio: Next.js (App Router) + TypeScript + Tailwind CSS.
@@ -28,3 +29,6 @@ Or from the terminal: `npm i -g vercel && vercel` inside this folder, then `verc
 ## Theme
 
 Light/dark follows the visitor's system setting and can be toggled from the header; the choice is remembered in `localStorage`.
+=======
+# omarsalah
+>>>>>>> b8e73ec077aadf0fa4b4a3cf13bb8d60ef7c3d4b
