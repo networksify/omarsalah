@@ -52,6 +52,8 @@ export const profile = {
   email: "networksify@gmail.com",
   github: "https://github.com/networksify",
   linkedin: "https://linkedin.com/in/omar-salah-47a29a392",
+  whatsapp: "https://wa.me/201096514988",
+  phoneDisplay: "+20 109 651 4988",
   cv: "/cv/omar-salah-cv.pdf",
   photo: "/omar-salah.jpg",
 };
