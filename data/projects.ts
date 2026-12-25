@@ -18,7 +18,7 @@ export const projects: Project[] = [
     title: "Store Dashboard",
     description:
       "Store dashboard for products, orders and staff, with a UI designed in Figma. Still in progress, with Supabase and auth next.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Auth"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Auth", "Figma"],
     href: "https://store-dashboard-nine.vercel.app",
     status: "live",
   },
